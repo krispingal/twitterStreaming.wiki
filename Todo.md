@@ -9,6 +9,7 @@ Some of the plans include:
 * Look into concurrent logging, maybe refer to [this][con_log]
 * Take action when receiving signals from external system. Maybe something like increased logging on recieving signal or proper shutdown of system.
 * Mail/Alert on receiving error.   
+* Get performance stats of system for a burst, on request, something like aop
 
 
 [logrus_url]: https://github.com/Sirupsen/logrus
